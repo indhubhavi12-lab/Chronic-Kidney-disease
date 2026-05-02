@@ -1,0 +1,41 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.2:5000
+Press CTRL+C to quit
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\MySQL.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Add Graphs using Plotly(Backend).py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\create_model.py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Add to response.py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Pass to template.py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\MongoDB.py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Frontend HTML2.py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Frontend (index.html).py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Flask Backend (app.py).py', reloading
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\OpenAI Backend.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\Pass to template.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\OpenAI Backend.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
+er is active!
+ * Debugger PIN: 369-197-892
+172.20.10.2 - - [02/May/2026 19:10:22] "GET / HTTP/1.1" 200 -
+172.20.10.2 - - [02/May/2026 19:10:22] "GET /favicon.ico HTTP/1.1" 404 -
+172.20.10.2 - - [02/May/2026 19:10:53] "POST /predict HTTP/1.1" 200 -
+ * Detected change in 'E:\\Hope AI\\Projects\\Chronic Kidney disease\\OpenAI Backend.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 369-197-892
